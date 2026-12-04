@@ -1,6 +1,7 @@
 extends TestCase
 ## "Spenden" in the main menu (GDD §19a, D-166): the button opens a dialog
-## that names where the money goes, and only "Zu Ko-fi" opens the Ko-fi page.
+## that names where the money goes, and only "Zu Ko-fi" opens Brandmauer's
+## Ko-fi shop item (D-167).
 
 const AREAS := ["ui"]  # ci-cd.md §2a
 
@@ -56,6 +57,8 @@ func test_dialog_says_where_the_money_goes_before_the_link() -> void:
 	assert_true(go != null, "Zu Ko-fi button")
 	if go:
 		go.pressed.emit()
-	assert_eq(_opened, ["https://ko-fi.com/brandmauer"])
+	# D-167: the Brandmauer shop item, not the shared page, whose plain tip
+	# button doesn't go to the cause.
+	assert_eq(_opened, ["https://ko-fi.com/s/103bac0128"])
 	if is_instance_valid(dlg) and not dlg.is_queued_for_deletion():
 		dlg.free()

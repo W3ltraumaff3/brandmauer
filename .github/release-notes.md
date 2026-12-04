@@ -2,8 +2,12 @@
 
 Danke, dass du mittestest! Das Spiel ist eine **Beta**: Es gibt Bugs, und das Balancing ist noch nicht fertig.
 
+### Neu in 0.5.3
+- **Spenden:** „Zu Ko-fi“ öffnet jetzt direkt den Artikel **„Brandmauer – Spende gegen Rechtsradikalismus“** auf Ko-fi. Die Ko-fi-Seite teilt sich Brandmauer jetzt mit einem anderen Spiel; der normale Trinkgeld-Knopf dort geht nicht an die Organisationen. Was du über den Brandmauer-Artikel gibst, wird vollständig weitergegeben.
+- **Wichtig für Koop:** Alle brauchen diese Version, ältere können nicht mitspielen.
+
 ### Neu in 0.5.2
-- **Spenden:** Im Hauptmenü gibt es jetzt den Knopf **„Spenden“**. Er erklärt, wohin das Geld geht, und öffnet dann die Ko-fi-Seite (ko-fi.com/brandmauer). Jede Spende geht an Organisationen gegen Rechtsextremismus, z. B. Amadeu Antonio Stiftung, EXIT-Deutschland, VBRG und Bundesverband Mobile Beratung.
+- **Spenden:** Im Hauptmenü gibt es jetzt den Knopf **„Spenden“**. Er erklärt, wohin das Geld geht, und öffnet dann die Ko-fi-Seite (ko-fi.com/brandmauer). Jede Spende geht an Organisationen gegen Rechtsradikalismus, z. B. Amadeu Antonio Stiftung, EXIT-Deutschland, VBRG und Bundesverband Mobile Beratung.
 - **Wichtig für Koop:** Alle brauchen diese Version, ältere können nicht mitspielen.
 
 ### Neu in 0.5.1
