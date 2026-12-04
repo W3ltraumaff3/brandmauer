@@ -1,9 +1,11 @@
 class_name DonateDialog
 extends UIDialog
-## "Spenden" (GDD §19a, D-166): says where the money goes, then opens the
-## Ko-fi page in the browser. The game never handles payments itself.
+## "Spenden" (GDD §19a, D-166): says where the money goes, then opens
+## Brandmauer's Ko-fi shop item in the browser. Not the Ko-fi page itself: it
+## is shared with other games and its plain tip button doesn't go to the cause
+## (D-167). The game never handles payments itself.
 
-const URL := "https://ko-fi.com/brandmauer"
+const URL := "https://ko-fi.com/s/103bac0128"
 const ORGS := ["DONATE_ORG_1", "DONATE_ORG_2", "DONATE_ORG_3", "DONATE_ORG_4"]
 
 ## Opens the URL; tests swap it for a recorder so no browser starts.

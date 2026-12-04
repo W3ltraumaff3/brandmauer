@@ -733,8 +733,8 @@ Saved immediately.
 
 The main menu also has a **Bug melden** button that opens the GitHub bug-report form.
 
-**Spenden** (main menu, next to "Beenden", D-166): opens a small dialog that first says where the money goes, then links to the Ko-fi page (`https://ko-fi.com/brandmauer`, opened in the browser). No money is handled in the game. Dialog text:
-- "Wohin dein Geld geht: Jede Spende gebe ich an Organisationen gegen Rechtsextremismus weiter, z. B.:"
+**Spenden** (main menu, next to "Beenden", D-166): opens a small dialog that first says where the money goes, then links to Brandmauer's own Ko-fi shop item "Brandmauer – Spende gegen Rechtsradikalismus" (`https://ko-fi.com/s/103bac0128`, opened in the browser), not to the Ko-fi page itself: the page is shared with other games, and its plain tip button doesn't go to the cause (D-167). No money is handled in the game. Dialog text:
+- "Wohin dein Geld geht: Der Link öffnet den Brandmauer-Spendenartikel auf Ko-fi. Jede Spende darüber gebe ich an Organisationen gegen Rechtsradikalismus weiter, z. B.:"
 - Amadeu Antonio Stiftung · EXIT-Deutschland (Ausstieg aus der Neonazi-Szene) · VBRG (Beratung für Betroffene rechter Gewalt) · Bundesverband Mobile Beratung
 - Buttons: "Abbrechen" and "Zu Ko-fi". The text is plain and serious, no satire: it's about real money.
 
